@@ -1,0 +1,88 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: #18181b;
+  border-bottom: 1px solid #2a2a2a;
+  padding: 0 1.5rem;
+  height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  text-decoration: none;
+  color: #fff;
+  font-weight: 700;
+}
+
+.header-brand-logo {
+  height: 24px;
+  width: 24px;
+}
+
+.header-nav {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.header-link {
+  padding: 0.4em 0.85em;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #aaa;
+  text-decoration: none;
+}
+
+.header-link:hover,
+.header-link.active {
+  color: #fff;
+  background: #2a2a2a;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.header-email {
+  font-size: 0.85rem;
+  color: #aaa;
+}
+
+.header-btn-ghost {
+  padding: 0.4em 1em;
+  border-radius: 6px;
+  background: transparent;
+  border: 1px solid #444;
+  color: #aaa;
+  font-size: 0.85rem;
+  text-decoration: none;
+}
+
+.header-btn-ghost:hover {
+  border-color: #646cff;
+  color: #fff;
+}
+
+.header-btn-primary {
+  padding: 0.4em 1em;
+  border-radius: 6px;
+  background: #646cff;
+  border: none;
+  color: #fff;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.header-btn-primary:hover {
+  opacity: 0.85;
+}

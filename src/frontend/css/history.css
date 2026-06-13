@@ -1,0 +1,405 @@
+.history-page {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.history-header {
+  display: flex;
+  align-items: baseline;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.history-heading {
+  font-size: 1.6rem;
+  margin: 0;
+}
+
+.loading-text { color: #555; }
+.error-text   { color: #f87171; }
+
+.stats-bar {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.75rem;
+  margin-bottom: 1.25rem;
+}
+
+.stat-card {
+  background: #1a1a1a;
+  border: 1px solid #333;
+  border-radius: 12px;
+  padding: 0.9rem 1rem;
+}
+
+.stat-card-label {
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #555;
+  margin: 0 0 0.3rem;
+}
+
+.stat-card-value {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.stat-card-value.positive { color: #4ade80; }
+.stat-card-value.neutral  { color: #fff; }
+
+.category-filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-bottom: 1rem;
+}
+
+.category-pill {
+  padding: 0.3em 0.85em;
+  border-radius: 999px;
+  border: 1px solid #333;
+  background: transparent;
+  color: #888;
+  font-size: 0.82rem;
+}
+
+.category-pill.active {
+  border-color: #646cff;
+  background: rgba(100, 108, 255, 0.12);
+  color: #fff;
+}
+
+.tab-bar {
+  display: flex;
+  gap: 0;
+  border-bottom: 1px solid #333;
+  margin-bottom: 1rem;
+}
+
+.tab-btn {
+  padding: 0.6em 1.25em;
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid transparent;
+  color: #666;
+  font-size: 0.9rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-bottom: -1px;
+}
+
+.tab-btn.active {
+  color: #fff;
+  border-bottom-color: #646cff;
+}
+
+.tab-count {
+  font-size: 0.72rem;
+  background: #2a2a2a;
+  border-radius: 999px;
+  padding: 0.1em 0.5em;
+  color: #888;
+}
+
+.tab-btn.active .tab-count {
+  background: rgba(100, 108, 255, 0.2);
+  color: #a5b4fc;
+}
+
+.listing-row {
+  background: #1a1a1a;
+  border: 1px solid #333;
+  border-radius: 12px;
+  padding: 1rem 1.25rem;
+  margin-bottom: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.listing-row-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.listing-row-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.listing-category-badge {
+  display: inline-block;
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #888;
+  background: #242424;
+  border: 1px solid #333;
+  border-radius: 4px;
+  padding: 0.1em 0.5em;
+  margin-bottom: 0.35rem;
+}
+
+.listing-row-name {
+  font-weight: 600;
+  font-size: 0.95rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin: 0 0 0.2rem;
+}
+
+.listing-row-meta {
+  font-size: 0.8rem;
+  color: #555;
+  margin: 0;
+}
+
+.listing-row-sold {
+  font-size: 0.8rem;
+  color: #666;
+  margin: 0.3rem 0 0;
+}
+
+.sale-delta-positive { color: #4ade80; font-weight: 600; }
+.sale-delta-negative { color: #f87171; font-weight: 600; }
+
+.listing-row-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.5rem;
+  flex-shrink: 0;
+}
+
+.listing-row-numbers {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.15rem;
+}
+
+.listing-row-payout {
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: #fff;
+}
+
+.listing-row-profit {
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.listing-row-profit.positive { color: #4ade80; }
+.listing-row-profit.negative { color: #f87171; }
+
+.listing-row-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.sold-btn {
+  background: transparent;
+  border: 1px solid #4ade80;
+  border-radius: 6px;
+  color: #4ade80;
+  font-size: 0.78rem;
+  padding: 0.3em 0.65em;
+}
+
+.sold-btn:hover {
+  background: rgba(74, 222, 128, 0.1);
+}
+
+.sold-badge {
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: #4ade80;
+  border: 1px solid #4ade80;
+  border-radius: 999px;
+  padding: 0.15em 0.6em;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.delete-btn {
+  background: transparent;
+  border: 1px solid #333;
+  border-radius: 6px;
+  color: #555;
+  font-size: 0.78rem;
+  padding: 0.3em 0.65em;
+}
+
+.delete-btn:hover {
+  border-color: #f87171;
+  color: #f87171;
+}
+
+.sold-input-row {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid #2a2a2a;
+}
+
+.sold-input-label {
+  font-size: 0.85rem;
+  color: #888;
+}
+
+.sold-input-wrap {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.sold-price-input {
+  max-width: 140px;
+}
+
+.sold-input-buttons {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.sold-submit-btn {
+  padding: 0.5em 1.25em;
+  font-size: 0.9rem;
+  margin-top: 0;
+}
+
+.form-input {
+  background: #1a1a1a;
+  border: 1px solid #444;
+  border-radius: 8px;
+  color: #fff;
+  padding: 0.6rem 0.8rem;
+  font-size: 0.95rem;
+  font-family: inherit;
+}
+
+.form-error {
+  color: #f87171;
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+.price-input-dollar {
+  color: #666;
+  font-size: 1rem;
+}
+
+.submit-btn {
+  padding: 0.65em 1.25em;
+  border-radius: 8px;
+  background: #646cff;
+  color: #fff;
+  border: none;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.submit-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.reset-btn {
+  padding: 0.65em 1em;
+  border-radius: 8px;
+  background: transparent;
+  border: 1px solid #444;
+  color: #aaa;
+  font-size: 0.9rem;
+}
+
+.sales-section {
+  margin-bottom: 1.5rem;
+}
+
+.sales-section-label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #555;
+  margin: 0 0 0.75rem;
+}
+
+.sale-row {
+  background: #1a1a1a;
+  border: 1px solid #333;
+  border-radius: 12px;
+  padding: 0.9rem 1.25rem;
+  margin-bottom: 0.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.sale-row-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.sale-row-title {
+  font-weight: 600;
+  font-size: 0.9rem;
+  margin: 0.25rem 0 0.15rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.sale-row-meta {
+  font-size: 0.78rem;
+  color: #555;
+  margin: 0;
+}
+
+.sale-row-price {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.15rem;
+  flex-shrink: 0;
+}
+
+.sale-price {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #fff;
+}
+
+.sale-profit {
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.sale-profit.positive { color: #4ade80; }
+.sale-profit.negative { color: #f87171; }
+
+.history-empty {
+  text-align: center;
+  color: #555;
+  padding: 3rem 0;
+  font-size: 0.95rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+}

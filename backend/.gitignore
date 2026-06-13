@@ -1,0 +1,7 @@
+.env
+api_results
+__pycache__/
+*.pyc
+test_assets
+test.http
+endpoint_test.http

@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+python-dotenv
+requests
+openai
+pydantic[email]
+python-multipart
+sqlalchemy
+psycopg2-binary
+passlib[bcrypt]
+bcrypt==4.0.1
+python-jose[cryptography]
+slowapi
+pytest
+httpx
