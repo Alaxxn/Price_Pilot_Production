@@ -13,7 +13,7 @@ You can save items to your inventory and mark them as sold to track actual profi
 
 ## How the pricing works
 
-The pricing isn't just an average. I built a clustering algorithm that finds the densest price range in the search results. This filters out accessories, bundles, and random outliers that eBay returns when you search a generic item name. It takes the median of that cluster as the estimated price.
+I use a clustering algorithm that finds the densest price range in the search results. This filters out accessories, bundles, and random outliers that eBay returns when you search a generic item name. It takes the median of that cluster as the estimated price.
 
 Shipping is estimated using USPS Priority Mail Zone 8 rates, which is worst case domestic (CA to NY), based on the item type.
 
